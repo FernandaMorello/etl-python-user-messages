@@ -1,0 +1,2 @@
+# Data manipulation and ETL
+pandas>=2.0.0
